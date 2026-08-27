@@ -1,0 +1,22 @@
+{
+  "short_name": "Planner",
+  "name": "My Daily Planner",
+  "description": "A visually appealing personal daily, weekly, and monthly planner with task tracking and subtasks.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22black%22/><path d=%22M30 20 v10 M70 20 v10 M20 35 h60 M25 30 h50 r10 rx10 v45 r-10 rx-10 h-50 r-10 rx-10 v-45%22 stroke=%22white%22 stroke-width=%226%22 stroke-linecap=%22round%22 fill=%22none%22/><circle cx=%2240%22 cy=%2250%22 r=%225%22 fill=%22white%22/><circle cx=%2260%22 cy=%2250%22 r=%225%22 fill=%22white%22/><circle cx=%2240%22 cy=%2265%22 r=%225%22 fill=%22white%22/><circle cx=%2260%22 cy=%2265%22 r=%225%22 fill=%22white%22/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22black%22/><path d=%22M30 20 v10 M70 20 v10 M20 35 h60 M25 30 h50 r10 rx10 v45 r-10 rx-10 h-50 r-10 rx-10 v-45%22 stroke=%22white%22 stroke-width=%226%22 stroke-linecap=%22round%22 fill=%22none%22/><circle cx=%2240%22 cy=%2250%22 r=%225%22 fill=%22white%22/><circle cx=%2260%22 cy=%2250%22 r=%225%22 fill=%22white%22/><circle cx=%2240%22 cy=%2265%22 r=%225%22 fill=%22white%22/><circle cx=%2260%22 cy=%2265%22 r=%225%22 fill=%22white%22/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#000000",
+  "orientation": "portrait"
+}

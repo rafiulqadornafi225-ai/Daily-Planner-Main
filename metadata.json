@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: My Daily Planner Website",
+  "description": "A visually appealing personal daily, weekly, and annual monthly planner with date lists and task tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

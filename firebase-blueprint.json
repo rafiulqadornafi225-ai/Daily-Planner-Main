@@ -1,0 +1,18 @@
+{
+  "collections": {
+    "tasks": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "date": { "type": "string" },
+        "completed": { "type": "boolean" },
+        "priority": { "type": "string" },
+        "category": { "type": "string" },
+        "time": { "type": "string", "optional": true },
+        "notes": { "type": "string", "optional": true },
+        "subtasks": { "type": "array", "optional": true }
+      }
+    }
+  }
+}
